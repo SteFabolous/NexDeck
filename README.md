@@ -129,3 +129,7 @@ With Samsung discontinuing the official *DeX for PC* Windows client on newer One
 ## License & Third-Party Notices
 
 NexDeck integrates open-source and Google-signed components under their respective licenses (including `scrcpy-server v5.2` under Apache-2.0 and Android SDK Platform-Tools `adb.exe` with `NOTICE.txt` bundled inside `Assets\platform-tools\`). Full attribution and SHA-256 digests are included in the distributed `THIRD-PARTY-NOTICES.md`.
+
+---
+
+<p align="center"><sub>Built with the assistance of AI.</sub></p>
